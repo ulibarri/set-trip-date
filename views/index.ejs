@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Set Trip Date - CSV</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 id="txtTitle">Actualizar fecha de viaje en CSV</h1>
+
+      <!-- Selector de idioma -->
+      <div class="lang-switch">
+        <span id="txtLanguageLabel">Idioma:</span>
+        <button type="button" class="lang-btn active" data-lang="es">ES</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </header>
+
+    <!-- Sección 1: Cargar CSV -->
+    <section class="section">
+      <h2 id="txtSection1Title">1. Cargar archivo CSV</h2>
+
+      <form id="uploadForm">
+        <input type="file" id="csvFileInput" name="file" accept=".csv" required />
+        <button type="submit" id="uploadButton">Cargar archivo</button>
+      </form>
+
+      <p id="uploadStatus" class="status-message"></p>
+      <p id="uploadCount" class="count-label"></p>
+
+      <div id="uploadPreviewContainer" class="table-container">
+        <h3 id="txtUploadPreviewTitle">Vista previa original</h3>
+        <div id="uploadPreview"></div>
+      </div>
+    </section>
+
+    <!-- Sección 2: Seleccionar fecha y procesar -->
+    <section class="section">
+      <h2 id="txtSection2Title">2. Seleccionar nueva fecha de viaje y procesar</h2>
+
+      <div class="date-control">
+        <label for="newDate" id="txtNewDateLabel">Nueva fecha de viaje:</label>
+        <input type="date" id="newDate" />
+        <button id="processButton">Procesar viajes</button>
+      </div>
+
+      <p id="processStatus" class="status-message"></p>
+      <p id="processCount" class="count-label"></p>
+
+      <div id="processPreviewContainer" class="table-container">
+        <h3 id="txtProcessPreviewTitle">Vista previa procesada</h3>
+        <div id="processPreview"></div>
+      </div>
+
+      <a id="downloadLink" href="/api/download" style="display:none;">
+        Descargar archivo CSV procesado
+      </a>
+    </section>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

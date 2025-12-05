@@ -1,0 +1,15 @@
+{
+  "name": "set-trip-date",
+  "version": "1.0.0",
+  "description": "Aplicación para actualizar fechas de viajes en CSV",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.22.1",
+    "multer": "^2.0.2",
+    "papaparse": "^5.4.1"
+  }
+}
